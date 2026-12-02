@@ -1,3 +1,7 @@
-﻿# Contact Page Documentation
+﻿# docs: document contact page and inquiry form
 
-Documents contact information, location details and restaurant opening hours.
+Documents restaurant address details, operating hours, and customer inquiry form in contact.html.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Casa_Restaurant`
+- Primary Source: `contact.html`
