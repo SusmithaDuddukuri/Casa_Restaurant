@@ -1,0 +1,1 @@
+(()=>{const t=document.querySelector('#notes');if(!t)return;t.maxLength=500;const c=document.createElement('small');c.textContent='0 / 500 characters';c.style.cssText='display:block;text-align:right;color:#777;margin-top:5px';t.after(c);t.addEventListener('input',()=>c.textContent=t.value.length+' / 500 characters')})();
