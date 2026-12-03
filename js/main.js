@@ -181,6 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Simple intersection observer for fade-in animations (optional polish) -----
   const observerOptions = {
+  (()=>{const s=document.createElement('script');s.src='js/features/contrast-toggle.js';document.body.appendChild(s)})();
     threshold: 0.12,
     rootMargin: '0px 0px -40px 0px'
   };
