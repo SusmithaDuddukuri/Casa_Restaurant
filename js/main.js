@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Mobile menu toggle -----
   const hamburger = document.querySelector('.hamburger');
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-dietary-filter.js';document.body.appendChild(s)})();
   const mobileMenu = document.querySelector('.mobile-menu');
 
   if (hamburger && mobileMenu) {
