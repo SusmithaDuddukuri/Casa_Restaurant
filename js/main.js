@@ -123,6 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Date should be today or future
       const dateField = form.querySelector('#date');
+  (()=>{const s=document.createElement('script');s.src='js/features/contact-copy-email.js';document.body.appendChild(s)})();
       if (dateField && dateField.value) {
         const selected = new Date(dateField.value);
         const today = new Date();
