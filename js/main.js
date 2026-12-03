@@ -170,6 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const targetId = this.getAttribute('href');
       if (targetId === '#') return;
       const target = document.querySelector(targetId);
+  (()=>{const s=document.createElement('script');s.src='js/features/text-size-controls.js';document.body.appendChild(s)})();
       if (target) {
         e.preventDefault();
         const headerHeight = document.querySelector('.header')?.offsetHeight || 80;
