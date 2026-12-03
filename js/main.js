@@ -159,6 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Set min date for reservation to today -----
   const dateInput = document.getElementById('date');
+  (()=>{const s=document.createElement('script');s.src='js/features/back-to-top.js';document.body.appendChild(s)})();
   if (dateInput) {
     const today = new Date().toISOString().split('T')[0];
     dateInput.setAttribute('min', today);
