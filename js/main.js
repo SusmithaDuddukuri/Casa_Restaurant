@@ -186,6 +186,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const observer = new IntersectionObserver((entries) => {
+  (()=>{const s=document.createElement('script');s.src='js/features/mobile-menu-escape.js';document.body.appendChild(s)})();
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
