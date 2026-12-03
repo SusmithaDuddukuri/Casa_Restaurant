@@ -50,6 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----- Menu category filters -----
   const filterBtns = document.querySelectorAll('.filter-btn');
   const menuCategories = document.querySelectorAll('.menu-category');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-guest-guidance.js';document.body.appendChild(s)})();
 
   if (filterBtns.length && menuCategories.length) {
     filterBtns.forEach(btn => {
