@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const header = document.querySelector('.header');
   if (header) {
     window.addEventListener('scroll', () => {
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-price-sort.js';document.body.appendChild(s)})();
       if (window.scrollY > 40) {
         header.classList.add('scrolled');
       } else {
