@@ -1,3 +1,7 @@
-﻿# Casa Bella Restaurant - Project Overview
+﻿# docs: expand project overview documentation
 
-Casa Bella is a responsive Italian restaurant website featuring homepage, menu, about, reservations and contact pages.
+Overview of the Casa Restaurant multi-page HTML5, CSS3, and vanilla JavaScript web application.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Casa_Restaurant`
+- Primary Source: `README.md`
