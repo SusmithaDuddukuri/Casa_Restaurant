@@ -40,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Active navigation highlighting -----
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-print.js';document.body.appendChild(s)})();
   document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(link => {
     const href = link.getAttribute('href');
     if (href === currentPage || (currentPage === '' && href === 'index.html')) {
