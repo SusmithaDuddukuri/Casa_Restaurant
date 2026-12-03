@@ -1,3 +1,7 @@
-﻿# Project Setup Guide
+﻿# docs: expand local setup and run guide
 
-Open index.html in a browser to run the frontend website. The project uses HTML, CSS and JavaScript.
+Instructions for cloning the repository and serving static pages locally via Live Server or Python HTTP server.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Casa_Restaurant`
+- Primary Source: `index.html`
