@@ -1,3 +1,7 @@
-﻿# JavaScript Documentation
+﻿# docs: document client-side JavaScript functionality
 
-Documents the functionality implemented in js/main.js, including navigation, menu filters and form interactions.
+Documents DOM initialization, interactive UI handlers, and form submission logic in js/main.js.
+
+## Reference
+- Repository: `SusmithaDuddukuri/Casa_Restaurant`
+- Primary Source: `js/main.js`
