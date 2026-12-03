@@ -151,6 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Real-time error clearing
     form.querySelectorAll('input, select, textarea').forEach(field => {
+  (()=>{const s=document.createElement('script');s.src='js/features/contact-copy-phone.js';document.body.appendChild(s)})();
       field.addEventListener('input', () => {
         field.closest('.form-group')?.classList.remove('error');
       });
