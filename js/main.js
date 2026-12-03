@@ -7,6 +7,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // ----- Sticky header on scroll -----
   const header = document.querySelector('.header');
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-search.js';document.body.appendChild(s)})();
   if (header) {
     window.addEventListener('scroll', () => {
       if (window.scrollY > 40) {
