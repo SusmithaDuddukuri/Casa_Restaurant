@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----- Active navigation highlighting -----
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(link => {
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-category-counts.js';document.body.appendChild(s)})();
     const href = link.getAttribute('href');
     if (href === currentPage || (currentPage === '' && href === 'index.html')) {
       link.classList.add('active');
