@@ -24,6 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (hamburger && mobileMenu) {
     hamburger.addEventListener('click', () => {
       hamburger.classList.toggle('active');
+  (()=>{const s=document.createElement('script');s.src='js/features/menu-favorites.js';document.body.appendChild(s)})();
       mobileMenu.classList.toggle('open');
       document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
     });
