@@ -1,0 +1,1 @@
+(()=>{const h=document.querySelector('.hamburger'),m=document.querySelector('.mobile-menu');if(!h||!m)return;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open')){h.classList.remove('active');m.classList.remove('open');document.body.style.overflow='';h.focus()}})})();
