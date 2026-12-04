@@ -162,6 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (dateInput) {
     const today = new Date().toISOString().split('T')[0];
     dateInput.setAttribute('min', today);
+  (()=>{const s=document.createElement('script');s.src='js/features/reading-progress.js';document.body.appendChild(s)})();
   }
 
   // ----- Smooth scroll for anchor links -----
