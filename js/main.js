@@ -103,6 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Email validation
       const email = form.querySelector('#email');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-local-date.js';document.body.appendChild(s)})();
       if (email && email.value) {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(email.value)) {
