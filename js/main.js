@@ -113,6 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Phone validation (basic)
       const phone = form.querySelector('#phone');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-confirmation-copy.js';document.body.appendChild(s)})();
       if (phone && phone.value) {
         const phoneRegex = /^[\d\s\-\+\(\)]{8,}$/;
         if (!phoneRegex.test(phone.value)) {
