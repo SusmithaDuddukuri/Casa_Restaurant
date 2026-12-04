@@ -79,6 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Reservation form validation & submission -----
   const form = document.getElementById('reservationForm');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-live-summary.js';document.body.appendChild(s)})();
   const formSuccess = document.getElementById('formSuccess');
 
   if (form) {
