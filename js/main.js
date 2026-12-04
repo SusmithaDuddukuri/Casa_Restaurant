@@ -213,4 +213,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   `;
   document.head.appendChild(style);
+  (()=>{const s=document.createElement('script');s.src='js/features/image-loading-optimization.js';document.body.appendChild(s)})();
 });
