@@ -1,0 +1,1 @@
+(()=>{document.querySelectorAll('.menu-category').forEach(c=>{const h=c.querySelector('h2');const n=c.querySelectorAll('.menu-item').length;if(h&&!h.querySelector('.menu-count')){const b=document.createElement('small');b.className='menu-count';b.textContent=' ('+n+' items)';b.style.cssText='font:500 .8rem Arial;color:#777';h.append(b)}})})();
