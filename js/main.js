@@ -93,6 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Required fields
       const requiredFields = form.querySelectorAll('[required]');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-reset.js';document.body.appendChild(s)})();
       requiredFields.forEach(field => {
         const group = field.closest('.form-group');
         if (!field.value.trim()) {
