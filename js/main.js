@@ -49,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ----- Menu category filters -----
   const filterBtns = document.querySelectorAll('.filter-btn');
+  (()=>{const s=document.createElement('script');s.src='js/features/reservation-notes-counter.js';document.body.appendChild(s)})();
   const menuCategories = document.querySelectorAll('.menu-category');
 
   if (filterBtns.length && menuCategories.length) {
